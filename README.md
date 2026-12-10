@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=MAHADEV%20JADHAV&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20%26%20Data%20Science%20Engineer%20%7C%20GenAI%20%26%20Analytics&descSize=18&descAlignY=62" width="100%" />
+  <img src="<img width="4096" height="1024" alt="image" src="https://github.com/user-attachments/assets/d440a669-d2e8-489f-b63a-91685a619813" />" width="100%" />
 </div>
 
 <p align="center">
