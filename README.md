@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="image_3217c6.jpg" alt="Mahadev Jadhav - Applied AI & Data Science Engineer" width="100%" />
+  <img src="WhatsApp%20Image%202026-12-10%20at%2011.40.18.jpeg" alt="Mahadev Jadhav - Applied AI & Data Science Engineer" width="100%" />
 </div>
 
 <p align="center">
@@ -39,4 +39,22 @@
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <img src="
+      <img src="https://img.shields.io/badge/Statsmodels-2E8B57?style=flat-square&logo=python&logoColor=white" />
+    </td>
+    <td valign="top" width="50%">
+      <b>Deployment & APIs</b><br/><br/>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=postman&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📊 GitHub Activity & Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mahadevjadhav03&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</p>
