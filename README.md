@@ -1,7 +1,6 @@
+<img width="4096" height="1024" alt="1796883006700" src="https://github.com/user-attachments/assets/0563690d-b89b-4242-9043-368fcb831583" />
 <div align="center">
-  <img src="WhatsApp%20Image%202026-12-10%20at%2011.40.18.jpeg" alt="Mahadev Jadhav - Applied AI & Data Science Engineer" width="100%" />
-</div>
-
+ 
 <p align="center">
   Building end-to-end <b>NLP & ML Systems</b>, <b>GenAI / RAG Workflows</b>, and <b>Decision Intelligence Platforms</b>.<br/>
   <i>"It's all about data."</i>
