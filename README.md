@@ -52,13 +52,7 @@
 
 ---
 
-### 📊 GitHub Activity & Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mahadevjadhav03&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
-
----
 
 ### 🚀 Featured Projects
 
