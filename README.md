@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="<img width="4096" height="1024" alt="image" src="https://github.com/user-attachments/assets/d440a669-d2e8-489f-b63a-91685a619813" />" width="100%" />
+  <img src="image_3217c6.jpg" alt="Mahadev Jadhav - Applied AI & Data Science Engineer" width="100%" />
 </div>
 
 <p align="center">
@@ -39,23 +39,4 @@
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
       <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-      <img src="https://img.shields.io/badge/Statsmodels-2E8B57?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <b>Deployment & APIs</b><br/><br/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=postman&logoColor=white" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 📊 GitHub Activity & Languages
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahadevjadhav03&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahadevjadhav03&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-</p>
+      <img src="
