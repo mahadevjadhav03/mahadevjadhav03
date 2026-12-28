@@ -62,10 +62,10 @@
 <a href="https://github.com/mahadevjadhav03/Insurance-Claims-Intelligence"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" /></a>
 </td>
 <td width="50%" valign="top">
-<h4>🛒 FMCG Product Coding Copilot</h4>
+<h4>🛒 <a href="https://github.com/mahadevjadhav03/fmcg-product-coding-copilot">FMCG Product Coding Copilot</a></h4>
 <p>Categorising FMCG products from Open Food Facts. <b>Stage: feasibility.</b> Planned: TF-IDF, DistilBERT, then LLM + retrieval.</p>
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" /></p>
-<img src="https://img.shields.io/badge/In%20Development-F59E0B?style=for-the-badge" alt="In Development" />
+<a href="https://github.com/mahadevjadhav03/fmcg-product-coding-copilot"><img src="https://img.shields.io/badge/In%20Development-F59E0B?style=for-the-badge" alt="In Development" /></a>
 </td>
 </tr>
 </table>
